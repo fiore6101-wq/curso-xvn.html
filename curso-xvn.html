@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="es" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XVN Trading - Curso Xavi Comas | TradeVault</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        brand: {
+                            400: '#4ade80',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                        },
+                        dark: {
+                            bg: '#0a0d14',
+                            card: '#121722',
+                            border: '#1e2638',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0a0d14;
+            color: #e2e8f0;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #4ade80 0%, #3b82f6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0a0d14; }
+        ::-webkit-scrollbar-thumb { background: #1e2638; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #22c55e; }
+    </style>
+</head>
+<body class="bg-[#0a0d14] text-slate-200 antialiased min-h-screen flex flex-col justify-between selection:bg-brand-500 selection:text-white">
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-40 bg-[#0a0d14]/90 backdrop-blur-md border-b border-dark-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-600 to-emerald-400 flex items-center justify-center text-slate-950 font-bold text-xl shadow-lg shadow-brand-500/20 group-hover:scale-105 transition-transform">
+                    <i class="fa-solid font-mono fa-chart-line"></i>
+                </div>
+                <div>
+                    <span class="text-xl font-extrabold tracking-tight text-white flex items-center gap-1.5">
+                        Trade<span class="gradient-text">Vault</span>
+                    </span>
+                    <span class="text-[10px] uppercase font-bold text-slate-400 tracking-wider block -mt-1">Cursos Premium</span>
+                </div>
+            </a>
+
+            <a href="index.html#cursos" class="text-xs sm:text-sm font-semibold text-slate-300 hover:text-brand-400 transition-colors flex items-center gap-2 bg-dark-card px-4 py-2 rounded-xl border border-dark-border">
+                <i class="fa-solid fa-arrow-left"></i>
+                <span>Volver al Catálogo</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- BREADCRUMB -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+        <nav class="flex items-center gap-2 text-xs text-slate-400">
+            <a href="index.html" class="hover:text-white transition-colors">Inicio</a>
+            <i class="fa-solid fa-chevron-right text-[10px]"></i>
+            <a href="index.html#cursos" class="hover:text-white transition-colors">Day Trading & Scalping</a>
+            <i class="fa-solid fa-chevron-right text-[10px]"></i>
+            <span class="text-brand-400 font-semibold truncate">XVN Trading - Xavi Comas</span>
+        </nav>
+    </div>
+
+    <!-- MAIN PRODUCT SECTION -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+            <!-- COLUMNA IZQUIERDA: PORTADA Y GARANTÍAS (STICKY EN DESKTOP) -->
+            <div class="lg:col-span-5 lg:sticky lg:top-28 space-y-6">
+                <div class="relative rounded-2xl overflow-hidden bg-dark-card border border-dark-border shadow-2xl">
+                    <div class="absolute top-4 left-4 z-10 px-3 py-1.5 rounded-full bg-brand-500 text-slate-950 font-extrabold text-xs uppercase tracking-wider shadow-lg">
+                        Ahorra +80% Hoy
+                    </div>
+                    <div class="absolute top-4 right-4 z-10 px-3 py-1.5 rounded-full bg-slate-950/90 border border-amber-500/40 text-amber-400 font-bold text-xs">
+                        <i class="fa-solid fa-fire mr-1"></i> Top Ventas
+                    </div>
+
+                    <div class="aspect-[4/3] w-full bg-slate-950 overflow-hidden">
+                        <img src="img/xavi.jpeg" alt="XVN Trading - Curso Xavi Comas" class="w-full h-full object-cover object-center">
+                    </div>
+
+                    <div class="p-4 bg-slate-950/90 border-t border-dark-border flex items-center justify-between text-xs">
+                        <span class="flex items-center gap-2 text-emerald-400 font-semibold">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                            Entrega Digital Inmediata
+                        </span>
+                        <span class="text-slate-400 font-mono">Calidad 1080p HD</span>
+                    </div>
+                </div>
+
+                <!-- Caja de confianza rápida -->
+                <div class="grid grid-cols-3 gap-3 text-center">
+                    <div class="p-3 rounded-xl bg-dark-card border border-dark-border">
+                        <i class="fa-solid fa-cloud-arrow-down text-brand-400 text-lg mb-1"></i>
+                        <div class="text-[11px] font-bold text-white">Descargable</div>
+                        <div class="text-[10px] text-slate-400">Drive / Mega</div>
+                    </div>
+                    <div class="p-3 rounded-xl bg-dark-card border border-dark-border">
+                        <i class="fa-solid fa-infinity text-brand-400 text-lg mb-1"></i>
+                        <div class="text-[11px] font-bold text-white">Sin Caducidad</div>
+                        <div class="text-[10px] text-slate-400">Acceso 24/7</div>
+                    </div>
+                    <div class="p-3 rounded-xl bg-dark-card border border-dark-border">
+                        <i class="fa-solid fa-shield-halved text-brand-400 text-lg mb-1"></i>
+                        <div class="text-[11px] font-bold text-white">100% Original</div>
+                        <div class="text-[10px] text-slate-400">Material íntegro</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- COLUMNA DERECHA: DETALLES, SELECTOR DE PLAN, DESCRIPCIÓN Y TEMARIO -->
+            <div class="lg:col-span-7 space-y-8">
+                
+                <!-- Encabezado del Producto -->
+                <div>
+                    <div class="flex flex-wrap items-center gap-2 mb-3">
+                        <span class="text-xs font-mono font-bold text-brand-400 bg-brand-500/10 px-3 py-1 rounded-md border border-brand-500/20">
+                            DAY TRADING &amp; SMALL CAPS
+                        </span>
+                        <span class="text-xs text-amber-400 flex items-center gap-1 font-semibold">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="text-slate-400 ml-1">(4.9 / 5 • +620 alumnos)</span>
+                        </span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight">
+                        XVN Trading – Formación Completa de Day Trading en Small Caps (Xavi Comas)
+                    </h1>
+                    <p class="text-sm text-slate-400 mt-2">
+                        Mentor: <strong class="text-slate-200">Xavi Comas (XVNTrading)</strong> • Idioma: <strong class="text-slate-200">Español (+ Teoría en Inglés)</strong>
+                    </p>
+                </div>
+
+                <!-- SELECTOR DE MODALIDAD Y PRECIO -->
+                <div class="p-6 rounded-2xl bg-dark-card border border-dark-border space-y-5 shadow-xl">
+                    <div class="flex items-center justify-between">
+                        <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Elige tu modalidad de acceso:</span>
+                        <span class="text-xs font-mono text-red-400 line-through">Oficial: 325€/mes ó 1.575€</span>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <!-- Opción 1: Vitalicio -->
+                        <div id="planLifetime" onclick="selectPlan('lifetime')" class="p-4 rounded-xl border-2 border-brand-500 bg-brand-500/10 cursor-pointer transition-all relative">
+                            <span class="absolute -top-2.5 right-3 bg-brand-500 text-slate-950 text-[10px] font-extrabold px-2 py-0.5 rounded-full uppercase">
+                                Recomendado
+                            </span>
+                            <div class="text-xs font-bold text-slate-300">Acceso De Por Vida</div>
+                            <div class="text-2xl font-extrabold text-white font-mono mt-1">300€ <span class="text-xs font-normal text-brand-400">pago único</span></div>
+                            <div class="text-[11px] text-slate-400 mt-1">Descarga completa + actualizaciones</div>
+                        </div>
+
+                        <!-- Opción 2: Mensual -->
+                        <div id="planMonthly" onclick="selectPlan('monthly')" class="p-4 rounded-xl border border-dark-border bg-slate-950/60 hover:border-slate-600 cursor-pointer transition-all">
+                            <div class="text-xs font-bold text-slate-300">Acceso Mensual</div>
+                            <div class="text-2xl font-extrabold text-white font-mono mt-1">56€ <span class="text-xs font-normal text-slate-400">/ mes</span></div>
+                            <div class="text-[11px] text-slate-400 mt-1">Sin permanencia, cancela cuando quieras</div>
+                        </div>
+                    </div>
+
+                    <!-- Botón Principal de Compra -->
+                    <button onclick="openCheckout()" class="w-full py-4 rounded-xl bg-brand-500 hover:bg-brand-600 text-slate-950 font-extrabold text-base transition-all shadow-lg shadow-brand-500/25 flex items-center justify-center gap-2 cursor-pointer">
+                        <i class="fa-solid fa-bolt"></i>
+                        <span id="buyButtonText">Obtener Acceso Vitalicio Ahora – 300€</span>
+                    </button>
+
+                    <!-- Métodos de pago -->
+                    <div class="pt-3 border-t border-dark-border flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400">
+                        <span>Pagos seguros aceptados:</span>
+                        <div class="flex items-center gap-3 text-slate-300 font-medium">
+                            <span><i class="fa-brands fa-bitcoin text-amber-500"></i> USDT / BTC</span>
+                            <span><i class="fa-solid fa-credit-card text-blue-400"></i> Tarjeta</span>
+                            <span><i class="fa-brands fa-paypal text-sky-400"></i> PayPal</span>
+                            <span><i class="fa-solid fa-mobile-screen text-emerald-400"></i> Bizum</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DESCRIPCIÓN DEL CURSO -->
+                <div class="space-y-4 text-sm text-slate-300 leading-relaxed">
+                    <h2 class="text-xl font-extrabold text-white flex items-center gap-2">
+                        <span class="w-1.5 h-6 bg-brand-500 rounded-full"></span>
+                        ¿Qué es XVN Trading y qué aprenderás?
+                    </h2>
+                    <p>
+                        <strong class="text-white">XVNTrading</strong> es la academia de referencia en el mercado hispano fundada por <strong class="text-white">Xavi Comas</strong>, enfocada exclusivamente en el <strong class="text-brand-400">Day Trading y Scalping sobre acciones americanas de baja capitalización (Small Caps)</strong> en el NASDAQ y NYSE.
+                    </p>
+                    <p>
+                        A diferencia de cursos genéricos basados en indicadores retrasados, la metodología de Xavi se centra en entender cómo se mueve realmente el flujo de órdenes en el mercado americano: detección de catalizadores en el <em>premarket</em>, lectura de la cinta (<strong class="text-white">Tape Reading</strong>), libro de órdenes (<strong class="text-white">Level 2</strong>), patrones de alta probabilidad tanto en largo (<strong class="text-white">Long</strong>) como en corto (<strong class="text-white">Short</strong>) y una gestión monetaria estricta para proteger el capital.
+                    </p>
+                </div>
+
+                <!-- PUNTOS CLAVE -->
+                <div class="p-6 rounded-2xl bg-dark-card border border-dark-border space-y-4">
+                    <h3 class="text-lg font-extrabold text-white">Lo que incluye tu acceso en TradeVault:</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-slate-200">
+                        <div class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-400 mt-0.5"></i>
+                            <span><strong>Teoría Completa de Small Caps:</strong> Desde cero hasta configuraciones avanzadas de plataformas y escáneres.</span>
+                        </div>
+                        <div class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-400 mt-0.5"></i>
+                            <span><strong>Estrategias Long & Short:</strong> Setups exactos de ruptura, parabolic short, gap & go y gestión de salida.</span>
+                        </div>
+                        <div class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-400 mt-0.5"></i>
+                            <span><strong>Tape Reading & Level 2:</strong> Cómo leer la intención institucional y detectar órdenes ocultas en tiempo real.</span>
+                        </div>
+                        <div class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-400 mt-0.5"></i>
+                            <span><strong>Sesiones en Vivo de Xavi (2024–2026):</strong> Grabaciones reales operando la apertura americana con explicación paso a paso.</span>
+                        </div>
+                        <div class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-400 mt-0.5"></i>
+                            <span><strong>Premarket Live & Revisiones Q&A:</strong> Análisis previo a la apertura y auditoría de operativas con todo el equipo XVN.</span>
+                        </div>
+                        <div class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-circle-check text-brand-400 mt-0.5"></i>
+                            <span><strong>Journaling & Risk Management:</strong> Plantillas de bitácora, reglas de pérdida máxima diaria y escalabilidad de cuenta.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TEMARIO DETALLADO DESPLEGABLE -->
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 class="text-xl font-extrabold text-white flex items-center gap-2">
+                            <span class="w-1.5 h-6 bg-brand-500 rounded-full"></span>
+                            Temario Completo del Curso
+                        </h2>
+                        <span class="text-xs font-mono text-slate-400">4 Bloques Principales</span>
+                    </div>
+
+                    <div class="space-y-3">
+                        <!-- Módulo 1 -->
+                        <details open class="group rounded-xl bg-dark-card border border-dark-border overflow-hidden">
+                            <summary class="p-4 cursor-pointer list-none flex items-center justify-between hover:bg-slate-800/40 transition-colors select-none">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-7 h-7 rounded-lg bg-brand-500/10 text-brand-400 font-mono font-bold text-xs flex items-center justify-center">01</span>
+                                    <span class="font-bold text-white text-sm">Módulo 1: Módulos Teoría (Core XVN)</span>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <span class="text-xs text-slate-400 hidden sm:inline">17 carpetas / lecciones</span>
+                                    <i class="fa-solid fa-chevron-down text-xs text-brand-400 transition-transform group-open:rotate-180"></i>
+                                </div>
+                            </summary>
+                            <ul class="p-4 pt-2 border-t border-dark-border bg-slate-950/50 space-y-2 text-xs text-slate-300">
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-folder text-brand-400/80"></i> 0. Introducción a la academia y hoja de ruta</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-folder text-brand-400/80"></i> 1. Teoría Small Caps (float, volumen relativo, dilución y offerings)</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-folder text-brand-400/80"></i> 2. Estrategias Long (patrones alcistas de momentum)</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-folder text-brand-400/80"></i> 3. Estrategias Short (exhaustion, backside y gestión de locates)</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-folder text-brand-400/80"></i> 4. Tape Reading y lectura avanzada de Level 2</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-folder text-brand-400/80"></i> 5. Risk Management, tamaño de posición y ejecución</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-folder text-brand-400/80"></i> 6. Conceptos de mercado (nuevo contenido actualizado)</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-folder text-brand-400/80"></i> 7. Journaling y estadística operativa</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-folder text-brand-400/80"></i> 8. Escalabilidad y objetivos financieros</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-folder text-brand-400/80"></i> 9. Scanner y cómo construir el Watchlist diario</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-folder text-brand-400/80"></i> 10. Brókers y Prop Firms recomendadas (nuevo contenido)</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-folder text-brand-400/80"></i> 11. Plataformas de trading, hotkeys y configuración (nuevo contenido)</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-folder text-brand-400/80"></i> 12 & 13. Módulos teoría antiguos + Day Trading en Small Caps PDF</li>
+                            </ul>
+                        </details>
+
+                        <!-- Módulo 2 -->
+                        <details class="group rounded-xl bg-dark-card border border-dark-border overflow-hidden">
+                            <summary class="p-4 cursor-pointer list-none flex items-center justify-between hover:bg-slate-800/40 transition-colors select-none">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-7 h-7 rounded-lg bg-brand-500/10 text-brand-400 font-mono font-bold text-xs flex items-center justify-center">02</span>
+                                    <span class="font-bold text-white text-sm">Módulo 2: Q&amp;A, Coaching y Premarket Live</span>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <span class="text-xs text-slate-400 hidden sm:inline">13 bloques de mentoría</span>
+                                    <i class="fa-solid fa-chevron-down text-xs text-brand-400 transition-transform group-open:rotate-180"></i>
+                                </div>
+                            </summary>
+                            <ul class="p-4 pt-2 border-t border-dark-border bg-slate-950/50 grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-slate-300">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-video text-brand-400/80"></i> 01. Revisiones Yoel</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-video text-brand-400/80"></i> 02. Revisiones Pablo</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-video text-brand-400/80"></i> 03. Revisiones Javi</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-video text-brand-400/80"></i> 04. Q&amp;A directos con Xavi</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-video text-brand-400/80"></i> 05. Sesiones Premarket Live</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-video text-brand-400/80"></i> 06. Chat with Traders</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-video text-brand-400/80"></i> 07. Revisiones Pinelo</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-video text-brand-400/80"></i> 08. Charlas de fin de semana</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-video text-brand-400/80"></i> 09. Revisiones Cesc</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-video text-brand-400/80"></i> 10. Revisiones Alejandro</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-video text-brand-400/80"></i> 11. Revisiones Tomi</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-video text-brand-400/80"></i> 12 &amp; 13. Revisiones David y Vitale</li>
+                            </ul>
+                        </details>
+
+                        <!-- Módulo 3 -->
+                        <details class="group rounded-xl bg-dark-card border border-dark-border overflow-hidden">
+                            <summary class="p-4 cursor-pointer list-none flex items-center justify-between hover:bg-slate-800/40 transition-colors select-none">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-7 h-7 rounded-lg bg-brand-500/10 text-brand-400 font-mono font-bold text-xs flex items-center justify-center">03</span>
+                                    <span class="font-bold text-white text-sm">Módulo 3: Sesiones de Trading en Vivo de Xavi</span>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <span class="text-xs text-slate-400 hidden sm:inline">Archivo 2024 – 2026</span>
+                                    <i class="fa-solid fa-chevron-down text-xs text-brand-400 transition-transform group-open:rotate-180"></i>
+                                </div>
+                            </summary>
+                            <ul class="p-4 pt-2 border-t border-dark-border bg-slate-950/50 space-y-2 text-xs text-slate-300">
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-play-circle text-brand-400"></i> Operativas reales grabadas en vivo – Temporada 2024</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-play-circle text-brand-400"></i> Operativas reales grabadas en vivo – Temporada 2025</li>
+                                <li class="flex items-center gap-2.5"><i class="fa-solid fa-play-circle text-brand-400"></i> Operativas reales grabadas en vivo – Temporada 2026</li>
+                            </ul>
+                        </details>
+
+                        <!-- Módulo 4 -->
+                        <details class="group rounded-xl bg-dark-card border border-dark-border overflow-hidden">
+                            <summary class="p-4 cursor-pointer list-none flex items-center justify-between hover:bg-slate-800/40 transition-colors select-none">
+                                <div class="flex items-center gap-3">
+                                    <span class="w-7 h-7 rounded-lg bg-brand-500/10 text-brand-400 font-mono font-bold text-xs flex items-center justify-center">04</span>
+                                    <span class="font-bold text-white text-sm">Bonus: English Theory (Formación en Inglés)</span>
+                                </div>
+                                <i class="fa-solid fa-chevron-down text-xs text-brand-400 transition-transform group-open:rotate-180"></i>
+                            </summary>
+                            <div class="p-4 pt-2 border-t border-dark-border bg-slate-950/50 text-xs text-slate-300">
+                                Incluye todo el material teórico estructurado en inglés para dominar la terminología exacta de Wall Street y reportes de la SEC.
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- SECCIÓN MEJORADA: NUESTRO CONTENIDO Y CASOS REALES (INSPIRADA EN XVNTRADING) -->
+    <section class="py-16 bg-[#0d111a] border-t border-dark-border">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Encabezado centrado con línea acento -->
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-mono font-bold uppercase tracking-widest text-amber-400">
+                    <i class="fa-solid fa-play mr-1"></i> Dentro de la Academia
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">
+                    Nuestro Contenido
+                </h2>
+                <div class="w-14 h-1 bg-gradient-to-r from-amber-500 to-brand-400 mx-auto mt-3 rounded-full"></div>
+                <p class="text-slate-400 text-sm mt-4">
+                    Un vistazo real al ecosistema de XVNTrading: sesiones en vivo, historias de alumnos rentables, trading floor presencial y entrevistas con traders profesionales.
+                </p>
+            </div>
+
+            <!-- Grid 4x2 (8 tarjetas con diseño mejorado) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <!-- Video Card 1 -->
+                <div onclick="openPreviewModal(0)" class="group cursor-pointer flex flex-col">
+                    <div class="text-xs font-bold text-slate-200 group-hover:text-brand-400 transition-colors text-center mb-2.5 truncate px-1">
+                        ¿Cómo opera un trader profesional?
+                    </div>
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-slate-950 border border-dark-border group-hover:border-brand-500/60 transition-all shadow-lg group-hover:shadow-brand-500/15">
+                        <!-- Ribbon diagonal estilo XVN -->
+                        <div class="absolute top-3 -left-8 z-20 -rotate-45 bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-extrabold text-[9px] tracking-wider uppercase px-8 py-0.5 shadow-md">
+                            XVNTrading
+                        </div>
+                        <!-- Fondo visual -->
+                        <img src="img/xavi.jpeg" alt="Recorrido por la Xavineta" class="w-full h-full object-cover opacity-55 group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent"></div>
+                        <!-- Overlay tipográfico estilo miniatura -->
+                        <div class="absolute inset-0 p-3 flex flex-col justify-between z-10">
+                            <div class="flex justify-end">
+                                <span class="text-[10px] font-mono bg-slate-950/80 text-slate-300 px-2 py-0.5 rounded border border-slate-800">24:18</span>
+                            </div>
+                            <div class="text-center">
+                                <span class="inline-block bg-slate-950/85 border border-white/10 px-2.5 py-1 rounded text-xs font-extrabold uppercase tracking-tight text-white">
+                                    RECORRIDO POR LA <span class="text-amber-400">XAVINETA</span>
+                                </span>
+                            </div>
+                        </div>
+                        <!-- Botón Play central -->
+                        <div class="absolute inset-0 flex items-center justify-center z-20 opacity-90 group-hover:opacity-100">
+                            <div class="w-11 h-11 rounded-full bg-brand-500/90 group-hover:bg-brand-400 text-slate-950 flex items-center justify-center shadow-xl group-hover:scale-110 transition-all">
+                                <i class="fa-solid fa-play text-sm ml-0.5"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 2 -->
+                <div onclick="openPreviewModal(1)" class="group cursor-pointer flex flex-col">
+                    <div class="text-xs font-bold text-slate-200 group-hover:text-brand-400 transition-colors text-center mb-2.5 truncate px-1">
+                        Llevé mi cuenta de 3.000 a 115.000€ en un año
+                    </div>
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-gradient-to-br from-blue-950 via-slate-950 to-slate-900 border border-dark-border group-hover:border-brand-500/60 transition-all shadow-lg group-hover:shadow-brand-500/15">
+                        <div class="absolute top-3 -left-8 z-20 -rotate-45 bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-extrabold text-[9px] tracking-wider uppercase px-8 py-0.5 shadow-md">
+                            XVNTrading
+                        </div>
+                        <div class="absolute inset-0 p-3 flex flex-col justify-between z-10">
+                            <div class="flex justify-end">
+                                <span class="text-[10px] font-mono bg-slate-950/80 text-emerald-400 px-2 py-0.5 rounded border border-emerald-500/30">TRACK RECORD</span>
+                            </div>
+                            <div class="text-center my-auto">
+                                <div class="text-2xl font-extrabold font-mono text-sky-400 drop-shadow">+3.000%</div>
+                                <div class="text-[11px] font-extrabold text-white uppercase tracking-wide">EN 1 AÑO HACIENDO TRADING</div>
+                            </div>
+                            <div class="text-[10px] text-slate-400 text-right font-mono">18:45</div>
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center z-20 opacity-0 group-hover:opacity-100 bg-slate-950/40 transition-opacity">
+                            <div class="w-11 h-11 rounded-full bg-brand-500 text-slate-950 flex items-center justify-center shadow-xl">
+                                <i class="fa-solid fa-play text-sm ml-0.5"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 3 -->
+                <div onclick="openPreviewModal(2)" class="group cursor-pointer flex flex-col">
+                    <div class="text-xs font-bold text-slate-200 group-hover:text-brand-400 transition-colors text-center mb-2.5 truncate px-1">
+                        ¿Qué esperar del day trading?
+                    </div>
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-gradient-to-br from-emerald-950 via-slate-950 to-slate-900 border border-dark-border group-hover:border-brand-500/60 transition-all shadow-lg group-hover:shadow-brand-500/15">
+                        <div class="absolute top-3 -left-8 z-20 -rotate-45 bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-extrabold text-[9px] tracking-wider uppercase px-8 py-0.5 shadow-md">
+                            XVNTrading
+                        </div>
+                        <div class="absolute inset-0 p-3 flex flex-col justify-between z-10">
+                            <div class="flex justify-end">
+                                <span class="text-[10px] font-mono bg-slate-950/80 text-slate-300 px-2 py-0.5 rounded border border-slate-800">REALIDAD</span>
+                            </div>
+                            <div class="text-center my-auto space-y-1">
+                                <span class="inline-block bg-white text-slate-950 font-extrabold text-xs px-2.5 py-0.5 rounded uppercase">TODO SOBRE</span>
+                                <div class="text-base font-extrabold text-emerald-400 tracking-wider uppercase">DAYTRADING</div>
+                            </div>
+                            <div class="text-[10px] text-slate-400 text-right font-mono">15:12</div>
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center z-20 opacity-0 group-hover:opacity-100 bg-slate-950/40 transition-opacity">
+                            <div class="w-11 h-11 rounded-full bg-brand-500 text-slate-950 flex items-center justify-center shadow-xl">
+                                <i class="fa-solid fa-play text-sm ml-0.5"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 4 -->
+                <div onclick="openPreviewModal(3)" class="group cursor-pointer flex flex-col">
+                    <div class="text-xs font-bold text-slate-200 group-hover:text-brand-400 transition-colors text-center mb-2.5 truncate px-1">
+                        "Todos podrían con esta estrategia"
+                    </div>
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-gradient-to-br from-slate-900 via-slate-950 to-red-950/50 border border-dark-border group-hover:border-brand-500/60 transition-all shadow-lg group-hover:shadow-brand-500/15">
+                        <div class="absolute top-3 -left-8 z-20 -rotate-45 bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-extrabold text-[9px] tracking-wider uppercase px-8 py-0.5 shadow-md">
+                            XVNTrading
+                        </div>
+                        <div class="absolute inset-0 p-3 flex flex-col justify-between z-10">
+                            <div class="flex justify-end">
+                                <span class="text-[10px] font-mono bg-slate-950/80 text-amber-400 px-2 py-0.5 rounded border border-amber-500/30">ALUMNO</span>
+                            </div>
+                            <div class="text-center my-auto px-2">
+                                <div class="text-xs font-bold text-white leading-snug">"Tenía un ratio de</div>
+                                <div class="text-base font-extrabold text-red-400">acierto del 90%"</div>
+                            </div>
+                            <div class="flex items-center justify-between text-[10px] text-slate-400 font-mono">
+                                <span class="text-emerald-400"><i class="fa-solid fa-arrow-trend-up"></i> Curva verificada</span>
+                                <span>21:04</span>
+                            </div>
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center z-20 opacity-0 group-hover:opacity-100 bg-slate-950/40 transition-opacity">
+                            <div class="w-11 h-11 rounded-full bg-brand-500 text-slate-950 flex items-center justify-center shadow-xl">
+                                <i class="fa-solid fa-play text-sm ml-0.5"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 5 -->
+                <div onclick="openPreviewModal(4)" class="group cursor-pointer flex flex-col">
+                    <div class="text-xs font-bold text-slate-200 group-hover:text-brand-400 transition-colors text-center mb-2.5 truncate px-1">
+                        La historia de éxito con Xavi Comas
+                    </div>
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-gradient-to-br from-amber-950/60 via-slate-950 to-slate-900 border border-dark-border group-hover:border-brand-500/60 transition-all shadow-lg group-hover:shadow-brand-500/15">
+                        <div class="absolute top-3 -left-8 z-20 -rotate-45 bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-extrabold text-[9px] tracking-wider uppercase px-8 py-0.5 shadow-md">
+                            XVNTrading
+                        </div>
+                        <div class="absolute inset-0 p-3 flex flex-col justify-between z-10">
+                            <div class="flex justify-end">
+                                <span class="text-[10px] font-mono bg-slate-950/80 text-purple-300 px-2 py-0.5 rounded border border-purple-500/30">PODCAST</span>
+                            </div>
+                            <div class="text-center my-auto px-2">
+                                <div class="text-[11px] font-extrabold text-white uppercase">MI OBJETIVO ES HACER</div>
+                                <div class="text-lg font-extrabold font-mono text-amber-400">$500,000</div>
+                            </div>
+                            <div class="text-[10px] text-slate-400 text-right font-mono">42:30</div>
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center z-20 opacity-0 group-hover:opacity-100 bg-slate-950/40 transition-opacity">
+                            <div class="w-11 h-11 rounded-full bg-brand-500 text-slate-950 flex items-center justify-center shadow-xl">
+                                <i class="fa-solid fa-play text-sm ml-0.5"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 6 -->
+                <div onclick="openPreviewModal(5)" class="group cursor-pointer flex flex-col">
+                    <div class="text-xs font-bold text-slate-200 group-hover:text-brand-400 transition-colors text-center mb-2.5 truncate px-1">
+                        Nuestro trading floor en vivo
+                    </div>
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-gradient-to-br from-slate-900 via-slate-950 to-blue-950/60 border border-dark-border group-hover:border-brand-500/60 transition-all shadow-lg group-hover:shadow-brand-500/15">
+                        <div class="absolute top-3 -left-8 z-20 -rotate-45 bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-extrabold text-[9px] tracking-wider uppercase px-8 py-0.5 shadow-md">
+                            XVNTrading
+                        </div>
+                        <div class="absolute inset-0 p-3 flex flex-col justify-between z-10">
+                            <div class="flex justify-end">
+                                <span class="text-[10px] font-mono bg-red-500/20 text-red-400 px-2 py-0.5 rounded border border-red-500/30">BARCELONA</span>
+                            </div>
+                            <div class="text-center my-auto">
+                                <span class="inline-block bg-red-600 text-white font-extrabold text-xs px-3 py-1 rounded tracking-wider uppercase shadow">
+                                    TRADING FLOOR
+                                </span>
+                            </div>
+                            <div class="text-[10px] text-slate-400 text-right font-mono">19:50</div>
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center z-20 opacity-0 group-hover:opacity-100 bg-slate-950/40 transition-opacity">
+                            <div class="w-11 h-11 rounded-full bg-brand-500 text-slate-950 flex items-center justify-center shadow-xl">
+                                <i class="fa-solid fa-play text-sm ml-0.5"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 7 -->
+                <div onclick="openPreviewModal(6)" class="group cursor-pointer flex flex-col">
+                    <div class="text-xs font-bold text-slate-200 group-hover:text-brand-400 transition-colors text-center mb-2.5 truncate px-1">
+                        Cómo funciona nuestra academia
+                    </div>
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-gradient-to-br from-cyan-950/70 via-slate-950 to-slate-900 border border-dark-border group-hover:border-brand-500/60 transition-all shadow-lg group-hover:shadow-brand-500/15">
+                        <div class="absolute top-3 -left-8 z-20 -rotate-45 bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-extrabold text-[9px] tracking-wider uppercase px-8 py-0.5 shadow-md">
+                            XVNTrading
+                        </div>
+                        <div class="absolute inset-0 p-3 flex flex-col justify-between z-10">
+                            <div class="flex justify-end">
+                                <span class="text-[10px] font-mono bg-slate-950/80 text-cyan-300 px-2 py-0.5 rounded border border-cyan-500/30">METODOLOGÍA</span>
+                            </div>
+                            <div class="text-center my-auto">
+                                <div class="text-xs font-extrabold text-amber-400 uppercase">DAY TRADING</div>
+                                <div class="text-sm font-extrabold text-white uppercase">SMALL CAPS</div>
+                            </div>
+                            <div class="text-[10px] text-emerald-400 text-center font-semibold">Cuidamos a todos los traders</div>
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center z-20 opacity-0 group-hover:opacity-100 bg-slate-950/40 transition-opacity">
+                            <div class="w-11 h-11 rounded-full bg-brand-500 text-slate-950 flex items-center justify-center shadow-xl">
+                                <i class="fa-solid fa-play text-sm ml-0.5"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 8 -->
+                <div onclick="openPreviewModal(7)" class="group cursor-pointer flex flex-col">
+                    <div class="text-xs font-bold text-slate-200 group-hover:text-brand-400 transition-colors text-center mb-2.5 truncate px-1">
+                        Xavineta Trading House
+                    </div>
+                    <div class="relative aspect-video rounded-xl overflow-hidden bg-gradient-to-br from-orange-950/50 via-slate-950 to-slate-900 border border-dark-border group-hover:border-brand-500/60 transition-all shadow-lg group-hover:shadow-brand-500/15">
+                        <div class="absolute top-3 -left-8 z-20 -rotate-45 bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-extrabold text-[9px] tracking-wider uppercase px-8 py-0.5 shadow-md">
+                            XVNTrading
+                        </div>
+                        <div class="absolute inset-0 p-3 flex flex-col justify-between z-10">
+                            <div class="flex justify-end">
+                                <span class="text-[10px] font-mono bg-slate-950/80 text-amber-300 px-2 py-0.5 rounded border border-amber-500/30">COMUNIDAD</span>
+                            </div>
+                            <div class="text-center my-auto">
+                                <div class="text-base font-extrabold tracking-tight text-white">XVN<span class="text-brand-400">TRADING</span></div>
+                                <div class="text-[10px] text-slate-400 uppercase tracking-widest mt-0.5">Trading House Retreat</div>
+                            </div>
+                            <div class="text-[10px] text-slate-400 text-right font-mono">14:10</div>
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center z-20 opacity-0 group-hover:opacity-100 bg-slate-950/40 transition-opacity">
+                            <div class="w-11 h-11 rounded-full bg-brand-500 text-slate-950 flex items-center justify-center shadow-xl">
+                                <i class="fa-solid fa-play text-sm ml-0.5"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 border-t border-dark-border py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-2">
+                <div class="w-7 h-7 rounded-lg bg-brand-500 flex items-center justify-center text-slate-950 font-bold text-xs">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <span class="text-base font-bold text-white">TradeVault</span>
+            </div>
+            <p class="text-xs text-slate-400 text-center">
+                © 2026 TradeVault. Todos los derechos reservados.
+            </p>
+            <a href="index.html" class="text-xs text-brand-400 hover:underline">Ver todos los cursos</a>
+        </div>
+    </footer>
+
+    <!-- MODAL DE VISTA PREVIA DE CONTENIDO -->
+    <div id="previewModal" onclick="if(event.target === this) closePreviewModal()" class="fixed inset-0 z-50 hidden bg-slate-950/85 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-dark-card border border-dark-border rounded-2xl max-w-lg w-full shadow-2xl relative p-6 sm:p-8">
+            <button onclick="closePreviewModal()" class="absolute top-5 right-5 text-slate-400 hover:text-white text-xl cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <span id="previewTag" class="text-xs font-mono font-bold text-amber-400 bg-amber-500/10 px-3 py-1 rounded-full border border-amber-500/20">
+                XVNTrading
+            </span>
+            <h3 id="previewTitle" class="text-xl font-extrabold text-white mt-3">Título</h3>
+            <p id="previewDesc" class="text-sm text-slate-300 mt-3 leading-relaxed">Descripción</p>
+            <div class="mt-5 p-4 rounded-xl bg-slate-950 border border-dark-border text-xs text-slate-400 flex items-center justify-between">
+                <span><i class="fa-solid fa-folder-open text-brand-400 mr-1.5"></i> Incluido en el paquete completo de TradeVault</span>
+                <span id="previewDuration" class="font-mono text-white">24:18</span>
+            </div>
+            <button onclick="closePreviewModal(); openCheckout();" class="mt-6 w-full py-3 rounded-xl bg-brand-500 hover:bg-brand-600 text-slate-950 font-extrabold text-sm transition-all cursor-pointer">
+                <i class="fa-solid fa-cart-shopping mr-1"></i> Acceder al Curso Completo
+            </button>
+        </div>
+    </div>
+
+    <!-- MODAL DE CHECKOUT -->
+    <div id="checkoutModal" onclick="if(event.target === this) closeCheckout()" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-dark-card border border-dark-border rounded-2xl max-w-md w-full shadow-2xl relative p-6 sm:p-8">
+            <button onclick="closeCheckout()" class="absolute top-5 right-5 text-slate-400 hover:text-white text-xl cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            
+            <div id="checkoutFormStep">
+                <div class="text-center mb-6">
+                    <span class="text-xs font-mono font-bold text-brand-400 bg-brand-500/10 px-3 py-1 rounded-full uppercase">
+                        Checkout Seguro TradeVault
+                    </span>
+                    <h3 class="text-xl font-bold text-white mt-2">XVN Trading - Xavi Comas</h3>
+                    <p id="checkoutPlanSummary" class="text-brand-400 font-mono font-bold text-lg mt-1">300€ • Acceso Vitalicio</p>
+                </div>
+
+                <form onsubmit="handleCheckoutSubmit(event)" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-1">Correo Electrónico (Entrega del curso)</label>
+                        <input type="email" required placeholder="tu-email@ejemplo.com" class="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-dark-border text-white text-sm focus:outline-none focus:border-brand-500">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-slate-300 mb-2">Método de Pago</label>
+                        <div class="grid grid-cols-2 gap-2 text-xs">
+                            <label class="p-3 rounded-xl border border-dark-border bg-slate-950 flex items-center gap-2 cursor-pointer hover:border-brand-500">
+                                <input type="radio" name="payment" value="crypto" checked class="accent-brand-500">
+                                <span class="text-white font-medium"><i class="fa-brands fa-bitcoin text-amber-500 mr-1"></i> Crypto (USDT)</span>
+                            </label>
+                            <label class="p-3 rounded-xl border border-dark-border bg-slate-950 flex items-center gap-2 cursor-pointer hover:border-brand-500">
+                                <input type="radio" name="payment" value="card" class="accent-brand-500">
+                                <span class="text-white font-medium"><i class="fa-solid fa-credit-card text-blue-400 mr-1"></i> Tarjeta</span>
+                            </label>
+                            <label class="p-3 rounded-xl border border-dark-border bg-slate-950 flex items-center gap-2 cursor-pointer hover:border-brand-500">
+                                <input type="radio" name="payment" value="bizum" class="accent-brand-500">
+                                <span class="text-white font-medium"><i class="fa-solid fa-mobile-screen text-emerald-400 mr-1"></i> Bizum</span>
+                            </label>
+                            <label class="p-3 rounded-xl border border-dark-border bg-slate-950 flex items-center gap-2 cursor-pointer hover:border-brand-500">
+                                <input type="radio" name="payment" value="paypal" class="accent-brand-500">
+                                <span class="text-white font-medium"><i class="fa-brands fa-paypal text-sky-400 mr-1"></i> PayPal</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-500 hover:bg-brand-600 text-slate-950 font-extrabold text-sm transition-all shadow-lg shadow-brand-500/20 cursor-pointer">
+                        Confirmar y Acceder al Curso
+                    </button>
+                </form>
+            </div>
+
+            <!-- Estado de Confirmación -->
+            <div id="checkoutSuccessStep" class="hidden text-center py-4">
+                <div class="w-16 h-16 bg-brand-500/20 text-brand-400 rounded-full flex items-center justify-center text-3xl mx-auto mb-4">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-white">¡Acceso Generado!</h3>
+                <p class="text-slate-300 text-sm mt-2">Ya tienes disponible la carpeta completa de XVN Trading.</p>
+
+                <div class="mt-5 p-4 rounded-xl bg-slate-950 border border-brand-500/30 text-left space-y-2">
+                    <div class="text-xs text-slate-400">Enlace directo Google Drive / Mega:</div>
+                    <div id="accessUrlBox" class="font-mono text-xs text-brand-400 break-all p-2 rounded bg-slate-900 border border-slate-800">
+                        https://tradevault.premium/access/xvn-trading-full
+                    </div>
+                </div>
+
+                <button onclick="copyAccessLink(this)" class="mt-4 w-full py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs transition-colors cursor-pointer">
+                    <i class="fa-solid fa-copy mr-1"></i> Copiar Enlace
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let selectedPlan = 'lifetime';
+
+        const previewItems = [
+            {
+                tag: "SETUP & WORKSPACE",
+                title: "¿Cómo opera un trader profesional? – Recorrido por la Xavineta",
+                desc: "Xavi muestra su estación de trabajo multimonitor, la disposición exacta de gráficos, escáneres de premarket, cinta (Time & Sales) y Level 2 utilizada durante la apertura americana.",
+                duration: "24:18"
+            },
+            {
+                tag: "CASO DE ÉXITO VERIFICADO",
+                title: "Llevé mi cuenta de 3.000€ a 115.000€ en un año (+3.000%)",
+                desc: "Desglose completo de cómo escalar una cuenta pequeña aplicando exclusivamente los patrones de momentum y gestión de riesgo enseñados dentro de XVNTrading.",
+                duration: "18:45"
+            },
+            {
+                tag: "MENTALIDAD & REALIDAD",
+                title: "¿Qué esperar realmente del Day Trading en Small Caps?",
+                desc: "Análisis transparente sobre la curva de aprendizaje, estadísticas reales de acierto, manejo de rachas negativas y expectativas realistas frente a promesas irreales.",
+                duration: "15:12"
+            },
+            {
+                tag: "ENTREVISTA ALUMNO",
+                title: "«Todos podrían con esta estrategia» – Ratio de acierto del 90%",
+                desc: "Conversación con alumno de la academia mostrando su bitácora auditada, curva de crecimiento constante y cómo filtró sus entradas para maximizar su tasa de acierto.",
+                duration: "21:04"
+            },
+            {
+                tag: "PODCAST XVN",
+                title: "La historia de éxito con Xavi Comas – Objetivo $500,000",
+                desc: "Charla en profundidad sobre el camino hacia la consistencia profesional, control emocional en días de alta volatilidad y mentalidad de crecimiento.",
+                duration: "42:30"
+            },
+            {
+                tag: "TRADING FLOOR EN VIVO",
+                title: "Nuestro Trading Floor presencial en Barcelona",
+                desc: "Así se vive la apertura de Wall Street desde las oficinas de XVNTrading junto a Xavi y el equipo de mentores operando en tiempo real.",
+                duration: "19:50"
+            },
+            {
+                tag: "ESTRUCTURA DE LA ACADEMIA",
+                title: "Cómo funciona nuestra academia por dentro",
+                desc: "Explicación del sistema de formación paso a paso: teoría estructurada, revisiones personalizadas de operaciones con mentores y sesiones de premarket diarias.",
+                duration: "16:40"
+            },
+            {
+                tag: "COMUNIDAD & RETIROS",
+                title: "Xavineta Trading House",
+                desc: "Convivencia y sesiones intensivas de trading junto a los miembros más activos de la comunidad XVNTrading.",
+                duration: "14:10"
+            }
+        ];
+
+        function openPreviewModal(index) {
+            const item = previewItems[index];
+            if (!item) return;
+            document.getElementById('previewTag').innerText = item.tag;
+            document.getElementById('previewTitle').innerText = item.title;
+            document.getElementById('previewDesc').innerText = item.desc;
+            document.getElementById('previewDuration').innerText = item.duration;
+            document.getElementById('previewModal').classList.remove('hidden');
+        }
+
+        function closePreviewModal() {
+            document.getElementById('previewModal').classList.add('hidden');
+        }
+
+        function selectPlan(plan) {
+            selectedPlan = plan;
+            const lifetimeBox = document.getElementById('planLifetime');
+            const monthlyBox = document.getElementById('planMonthly');
+            const buyBtn = document.getElementById('buyButtonText');
+
+            if (plan === 'lifetime') {
+                lifetimeBox.className = 'p-4 rounded-xl border-2 border-brand-500 bg-brand-500/10 cursor-pointer transition-all relative';
+                monthlyBox.className = 'p-4 rounded-xl border border-dark-border bg-slate-950/60 hover:border-slate-600 cursor-pointer transition-all';
+                buyBtn.innerText = 'Obtener Acceso Vitalicio Ahora – 300€';
+            } else {
+                monthlyBox.className = 'p-4 rounded-xl border-2 border-brand-500 bg-brand-500/10 cursor-pointer transition-all';
+                lifetimeBox.className = 'p-4 rounded-xl border border-dark-border bg-slate-950/60 hover:border-slate-600 cursor-pointer transition-all relative';
+                buyBtn.innerText = 'Suscribirse Plan Mensual Ahora – 56€/mes';
+            }
+        }
+
+        function openCheckout() {
+            const summary = selectedPlan === 'lifetime' ? '300€ • Pago Único De Por Vida' : '56€/mes • Suscripción Mensual';
+            document.getElementById('checkoutPlanSummary').innerText = summary;
+            document.getElementById('checkoutFormStep').classList.remove('hidden');
+            document.getElementById('checkoutSuccessStep').classList.add('hidden');
+            document.getElementById('checkoutModal').classList.remove('hidden');
+        }
+
+        function closeCheckout() {
+            document.getElementById('checkoutModal').classList.add('hidden');
+        }
+
+        function handleCheckoutSubmit(e) {
+            e.preventDefault();
+            document.getElementById('checkoutFormStep').classList.add('hidden');
+            document.getElementById('checkoutSuccessStep').classList.remove('hidden');
+        }
+
+        function copyAccessLink(btn) {
+            const text = document.getElementById('accessUrlBox').innerText.trim();
+            navigator.clipboard.writeText(text);
+            const orig = btn.innerHTML;
+            btn.innerHTML = '<i class="fa-solid fa-check text-emerald-400 mr-1"></i> ¡Enlace Copiado!';
+            setTimeout(() => btn.innerHTML = orig, 2500);
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeCheckout();
+                closePreviewModal();
+            }
+        });
+    </script>
+</body>
+</html>
